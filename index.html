@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Edna Njeru | Software Engineer</title>
+
+    <!-- Google Fonts -->
+    <link href="index.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+    <h2>Edna Njeru - Personal Portfolio</h2>
+
+    <div class="menu-toggle" id="menu-toggle">
+        ☰
+    </div>
+
+    <ul id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Hello, I'm Edna 👋</h1>
+        <p>Software Engineering Student | Full-Stack Developer | Networking Enthusiast</p>
+        <a href="#contact" class="btn">Contact Me</a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <h2>About Me</h2>
+        <p>
+            I am a results-driven Software Engineering student with hands-on experience 
+            in full-stack web development using React and Express. I have a strong foundation 
+            in databases, networking, and system design, and I am passionate about building 
+            real-world software solutions.
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section light">
+        <h2>Technical Skills</h2>
+        <div class="grid">
+            <div class="card">JavaScript</div>
+            <div class="card">Python</div>
+            <div class="card">React.js</div>
+            <div class="card">Node.js</div>
+            <div class="card">Express.js</div>
+            <div class="card">MySQL</div>
+            <div class="card">Git & GitHub</div>
+            <div class="card">Networking (VLAN, DHCP, Subnetting)</div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <h2>Projects</h2>
+
+        <div class="project">
+            <h3>Full-Stack Student Registration System</h3>
+            <p>
+                Built using React and Express with a MySQL database. 
+                Implemented full CRUD functionality and REST API integration.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Network Design & Configuration Simulations</h3>
+            <p>
+                Configured VLANs, inter-VLAN routing, and DHCP setup 
+                using Cisco Packet Tracer.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Small Business Website Planning</h3>
+            <p>
+                Designed branding and UI structure for a cake business, 
+                applying UI/UX and digital marketing principles.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Password Strength Checker System</h3>
+            <p>I developed a Real-Time password Strength Checker that bridges the gap between 
+                security and user interface. By leveraging Python for the vaidation logic and HTML and CSS 
+                for a responsive front-end, the application provides instantaneous feedback on password complexity. 
+                I implemented custom algorithms to evaluate entropy, checking for character diversity and length 
+                to help users create more secure digital credentials.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section light">
+        <h2>Contact</h2>
+        <p>Email: njeruedna23@gmail.com</p>
+        <p>Phone: +254726389178</p>
+        <p>Location: Nairobi, Kenya</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Edna Njeru | Software Engineering Student</p>
+    </footer>
+
+    <script>
+    const toggle = document.getElementById("menu-toggle");
+    const navLinks = document.getElementById("nav-links");
+
+    toggle.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+    });
+    </script>
+
+</body>
+</html>
